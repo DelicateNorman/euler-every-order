@@ -1,0 +1,19 @@
+$ python3 -B submission/check.py submission/sample.json
+{"finite_orders": [1, 32], "half_side": "1/100", "ratio": "3/400", "norm_bound": "1"}
+
+$ python3 -B submission/controls.py
+rejections by expected cause 18
+point accepted; exact unit-curl rotation through 12
+
+$ python3 -B submission/material.py
+matched all spatial coefficients through 32 nonzero 3720 reversed advection rejected
+
+$ python3 -B submission/square.py
+certified by Bernstein projection: half-side 1/100 orders 1..32 ratio 3/400
+certified by Bernstein projection: half-side 1/40 orders 1..32 ratio 3/400
+stationary point control excluded
+
+$ python3 -B submission/scales.py
+strict and weak exponent comparisons 13 mutations 7
+prefix extrema and neighbors 165
+coupled grids 2,3,4; oversized slab exceeds union budget
